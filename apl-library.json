@@ -1,20 +1,20 @@
 {
-  "name": "pytest_antilru",
-  "package": "pytest-antilru",
-  "version": "1.0.0",
-  "title": "مكتبة pytest_antilru — مكتبة pytest_antilru للغة APL للغة APL",
-  "description": "مكتبة pytest_antilru للغة APL. كلمات عربية للغة APL تلف حزمة pytest_antilru.",
-  "entry": "pytest_antilru_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pytest-antilru"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pytest_antilru"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pytest_antilru"
+ "name": "pytest_antilru",
+ "package": "pytest-antilru",
+ "version": "1.0.0",
+ "title": "مكتبة pytest_antilru للغة APL",
+ "description": "مكتبة pytest_antilru للغة APL. كلمات عربية للغة APL تلف حزمة pytest_antilru.",
+ "entry": "pytest_antilru_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pytest-antilru"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pytest_antilru"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pytest_antilru"
 }
